@@ -13,7 +13,7 @@ import { GooeyText } from "@/components/ui/gooey-text-morphing";
  */
 const IMAGES_BASE = [
   {
-    src: "/images/etlikyaylakasabi_1629920256_2648285513519960057_39180567620_1.jpg",
+    src: "/images/etlikyaylakasabi_1629920256_2648285513519960057_39180567620_1.webp",
     style: { top: "12%",    left: "9%",  width: "22.4vw", height: "59.3vh" },
     mobileStyle: { top: "15%", left: "5%", width: "40vw", height: "30vh" },
     delta: 1,
@@ -31,7 +31,7 @@ const IMAGES_BASE = [
     delta: 0.75,
   },
   {
-    src: "/images/etlikyaylakasabi_1661684832_2914746089249312712_39180567620_1.jpg",
+    src: "/images/etlikyaylakasabi_1661684832_2914746089249312712_39180567620_1.webp",
     style: { bottom: "-5%", left: "36%", width: "20.1vw", height: "47.7vh" },
     mobileStyle: { bottom: "5%", left: "10%", width: "45vw", height: "35vh" },
     delta: 1,

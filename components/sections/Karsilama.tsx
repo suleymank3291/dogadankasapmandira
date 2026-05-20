@@ -50,7 +50,7 @@ export default function Karsilama() {
         {/* Ödül görseli */}
         <div ref={imgRef} className="flex-shrink-0 w-48 md:w-64 lg:w-72 relative">
           <Image
-            src="/images/odul.png"
+            src="/images/odul.webp"
             alt="Ödül"
             width={320}
             height={320}

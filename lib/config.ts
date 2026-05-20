@@ -38,7 +38,7 @@ export const HERO_SLIDES = [
     altMetin: "Dana, kuzu ve koyun etlerinde en iyi kalite.",
   },
   {
-    src: "/images/katalog-3.jpg",
+    src: "/images/katalog-3.webp",
     baslik: "Taze & Hijyenik",
     altMetin: "Soğuk zinciri kırılmadan doğrudan sofraya.",
   },
@@ -58,18 +58,18 @@ export const KARSILAMA = {
 export const KATALOG = {
   gorsel1: "/images/katalog-1.jpg",
   gorsel2: "/images/katalog-2.jpg",
-  gorsel3: "/images/katalog-3.jpg",
+  gorsel3: "/images/katalog-3.webp",
   ortaYazi: "doğal. taze. lezzetli.",
   altMetin: "Ankara'nın en kaliteli kasabından.",
 };
 
 export const MUSTERI_GORSELLERI: MusteriGorseli[] = [
-  { src: "/images/etlikyaylakasabi_1629920256_2648285513519960057_39180567620_1.jpg", alt: "Müşteri 1" },
+  { src: "/images/etlikyaylakasabi_1629920256_2648285513519960057_39180567620_1.webp", alt: "Müşteri 1" },
   { src: "/images/etlikyaylakasabi_1630223435_2650828766525996029_39180567620_1.jpg", alt: "Müşteri 2" },
-  { src: "/images/etlikyaylakasabi_1630585603_2653866853242422657_39180567620_1.jpg", alt: "Müşteri 3" },
+  { src: "/images/etlikyaylakasabi_1630585603_2653866853242422657_39180567620_1.webp", alt: "Müşteri 3" },
   { src: "/images/etlikyaylakasabi_1631284916_2659733112244150071_39180567620_1.jpg", alt: "Müşteri 4" },
   { src: "/images/etlikyaylakasabi_1631284916_2659733112269481042_39180567620_2.jpg", alt: "Müşteri 5" },
-  { src: "/images/etlikyaylakasabi_1632318703_2668405144322981207_39180567620_1.jpg", alt: "Müşteri 6" },
+  { src: "/images/etlikyaylakasabi_1632318703_2668405144322981207_39180567620_1.webp", alt: "Müşteri 6" },
   { src: "/images/etlikyaylakasabi_1632664278_2671304038975395169_39180567620_1.jpg", alt: "Müşteri 7" },
   { src: "/images/etlikyaylakasabi_1633689666_2679905620838807136_39180567620_2.jpg", alt: "Müşteri 8" },
   { src: "/images/etlikyaylakasabi_1633689666_2679905620880785268_39180567620_1.jpg", alt: "Müşteri 9" },
@@ -85,7 +85,7 @@ export const MUSTERI_GORSELLERI: MusteriGorseli[] = [
   { src: "/images/etlikyaylakasabi_1652007096_2833563355181516159_39180567620_1.jpg", alt: "Müşteri 19" },
   { src: "/images/etlikyaylakasabi_1659780415_2898770685694857605_39180567620_1.jpg", alt: "Müşteri 20" },
   { src: "/images/etlikyaylakasabi_1660396633_2903939899053545993_39180567620_1.jpg", alt: "Müşteri 21" },
-  { src: "/images/etlikyaylakasabi_1661684832_2914746089249312712_39180567620_1.jpg", alt: "Müşteri 22" },
+  { src: "/images/etlikyaylakasabi_1661684832_2914746089249312712_39180567620_1.webp", alt: "Müşteri 22" },
   { src: "/images/etlikyaylakasabi_1661770804_2915467280419210050_39180567620_1.jpg", alt: "Müşteri 23" },
   { src: "/images/etlikyaylakasabi_1661961140_2917063928362761524_39180567620_1.jpg", alt: "Müşteri 24" },
   { src: "/images/etlikyaylakasabi_1663510893_2930064202811506642_39180567620_1.jpg", alt: "Müşteri 25" },

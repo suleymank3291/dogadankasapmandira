@@ -22,7 +22,7 @@ export default function Hakkimizda() {
               className="w-full lg:w-1/2 relative aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white"
             >
               <Image
-                src="/images/odul.png"
+                src="/images/odul.webp"
                 alt="2025 Yılı Enleri Ödül Töreni"
                 fill
                 className="object-cover"
@@ -119,7 +119,7 @@ export default function Hakkimizda() {
               className="w-full lg:w-1/2 relative aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white"
             >
               <Image
-                src="/images/etin jonu.png"
+                src="/images/etin jonu.webp"
                 alt="Oğulcan Genç - Etin Jönü"
                 fill
                 className="object-cover"

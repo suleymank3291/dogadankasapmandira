@@ -38,7 +38,7 @@ const KATEGORILER: UstKategori[] = [
           "Kasabın soğuk hücrelerinde günlerce dinlendirilen etler, lif lif yumuşarken içindeki tüm lezzeti derinleştirir. T-Bone, Dallas ve Antrikot — bıçak değer değmez fark edilir bu fark.",
         altMetin:
           "Özel bir akşam için sofranızı kurmadan önce bir kez deneyin. Geri dönüşü olmayan bir lezzet bu.",
-        gorsel: "/images/kategori/dry-aged-steak.jpg",
+        gorsel: "/images/kategori/dry-aged-steak.webp",
       },
       {
         slug: "mangal-atesi",
@@ -48,7 +48,7 @@ const KATEGORILER: UstKategori[] = [
           "Kuzu pirzola, antrikot, külbastı, şişlik etler. Doğru kesim, doğru kalınlık, doğru mermer dağılımı — ateşin üstünde izi çıkar, içi pembe kalır.",
         altMetin:
           "Bu hafta sonu misafir mi var? Mangalı yakın, gerisini biz hallettik.",
-        gorsel: "/images/kategori/kuzu-pirzola.jpg",
+        gorsel: "/images/kategori/kuzu-pirzola.webp",
       },
       {
         slug: "kofte-sucuk",
@@ -58,7 +58,7 @@ const KATEGORILER: UstKategori[] = [
           "İnegöl, kaşarlı, kasap köftesi ve ev yapımı sucuk — tamamı bizim özel baharatımızla, sabah yoğrulan taze kıymadan. Hazır köfte miydi demeyin, bir tadın.",
         altMetin:
           "Çocuklar için, hızlı bir akşam yemeği için ya da sırf kendinizi şımartmak için. Her lokmada emeğimiz var.",
-        gorsel: "/images/kategori/kofte-sucuk.jpg",
+        gorsel: "/images/kategori/kofte-sucuk.webp",
       },
       {
         slug: "ev-yemeklik",
@@ -68,7 +68,7 @@ const KATEGORILER: UstKategori[] = [
           "Kıyma, kuşbaşı, sote, kemikli et — evin eksiği neyse biz buradayız. Her sabah taze gelen parçalardan istediğiniz gramajda, kasap kesimi.",
         altMetin:
           "Pazarda zaman kaybetmeyin. Sabah sipariş verin, akşam sofranızda taze et olsun.",
-        gorsel: "/images/kategori/gunluk-et.jpg",
+        gorsel: "/images/kategori/gunluk-et.webp",
       },
     ],
   },
@@ -85,7 +85,7 @@ const KATEGORILER: UstKategori[] = [
           "Kanat, kelebek, kemiksiz ızgara tava, tavuk şiş — ateşte kararıp kokusu etrafa yayılsın diye özel hazırlanmış parçalar. Derisini altın sarısına çevirenler için.",
         altMetin:
           "Mangal kurmadan önce et seçin — geri kalanı zaten kolay.",
-        gorsel: "/images/kategori/tavuk-kanat.jpg",
+        gorsel: "/images/kategori/tavuk-kanat.webp",
       },
       {
         slug: "marine-lezzetler",
@@ -95,7 +95,7 @@ const KATEGORILER: UstKategori[] = [
           "Köri, barbekü, kekik — kasapta marine edilmiş, tavaya atmaya hazır. Sosun içine sinmiş lezzet, kendiniz yapmaya çalışınca hep bir şeylerin eksik kaldığını hissedersiniz. Biz zaten yaptık.",
         altMetin:
           "Zamanınız mı yok? Tepsiye dök, fırına ver — 35 dakika sonra sofrada.",
-        gorsel: "/images/kategori/marine-tavuk.jpg",
+        gorsel: "/images/kategori/marine-tavuk.webp",
       },
       {
         slug: "tencere-sote",
@@ -105,7 +105,7 @@ const KATEGORILER: UstKategori[] = [
           "Kuşbaşı doğranmış tavuk, sote eti, haşlamalık baget, çorbalık sırt. Sotelemelik ince dilimler, çorbaya girecek parçalar, sulu yemek için tam doğrulmuş etler — her biri ayrı ayrı hazır.",
         altMetin:
           "Akşam yemeği planınız ne olursa olsun, doğru kesim burada sizi bekliyor.",
-        gorsel: "/images/kategori/tavuk-sote.jpg",
+        gorsel: "/images/kategori/tavuk-sote.webp",
       },
       {
         slug: "firinlik",
@@ -115,7 +115,7 @@ const KATEGORILER: UstKategori[] = [
           "Bütün fırınlık piliç, kalçalı but, fırın torbasında pişmeye hazır baharatlı tavuk. Pazar öğleni fırından çıkan o kokunun sırrı büyük ölçüde doğru etten geçiyor.",
         altMetin:
           "Aile sofrasını hazırlarken zamandan kazanın — eti alın, fırına verin, kokuyu siz yapın.",
-        gorsel: "/images/kategori/firinlik-pilis.jpg",
+        gorsel: "/images/kategori/firinlik-pilis.webp",
       },
     ],
   },

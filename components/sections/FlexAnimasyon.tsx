@@ -119,7 +119,7 @@ export default function FlexAnimasyon() {
         }}
       >
         <Image
-          src="/images/kategori/dry-aged-steak.jpg"
+          src="/images/kategori/dry-aged-steak.webp"
           alt=""
           fill
           className="object-cover"
@@ -142,7 +142,7 @@ export default function FlexAnimasyon() {
         }}
       >
         <Image
-          src="/images/kategori/kuzu-pirzola.jpg"
+          src="/images/kategori/kuzu-pirzola.webp"
           alt=""
           fill
           className="object-cover"

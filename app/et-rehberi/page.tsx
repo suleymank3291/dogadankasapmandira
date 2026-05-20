@@ -208,7 +208,7 @@ export default function EtRehberi() {
   const dirRef = useRef(1);
 
   const spots  = hayvan === "dana" ? DANA_SPOTS : KUZU_SPOTS;
-  const gorsel = hayvan === "dana" ? "/et-bolumleri/dana.jpg" : "/et-bolumleri/kuzu.jpg";
+  const gorsel = hayvan === "dana" ? "/et-bolumleri/dana.webp" : "/et-bolumleri/kuzu.webp";
 
   const handleHayvan = (h: "dana" | "kuzu") => {
     dirRef.current = h === "kuzu" ? 1 : -1;
