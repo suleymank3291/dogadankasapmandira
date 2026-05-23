@@ -11,14 +11,14 @@ export default function Footer() {
         <div className="flex flex-col items-center md:items-start space-y-4">
           <div className="flex items-center gap-3">
             <div className="relative w-12 h-12">
-              <Image src="/logo.jpg" alt={SITE.marka} fill className="object-contain rounded-full" />
+              <Image src="/logo.png" alt={SITE.marka} fill className="object-contain rounded-full" />
             </div>
             <span className="text-xl font-serif font-bold tracking-widest">{SITE.marka}</span>
           </div>
           <p className="text-sm text-white/50 max-w-xs leading-relaxed">
-            {SITE.sehir} — Günlük taze et, özel kesim, hijyen garantisi.
+            {SITE.sehir} — Günlük taze et, özenli kesim, güvenilir hizmet.
           </p>
-          <p className="text-sm text-white/40">🏆 Ankara&apos;da Yılın Kasabı</p>
+          <p className="text-sm text-white/40">🌿 Doğallığın ve Ustalığın Buluştuğu Adres</p>
         </div>
 
         {/* Linkler */}

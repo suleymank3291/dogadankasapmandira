@@ -47,14 +47,13 @@ export default function Karsilama() {
     >
       <div className="container mx-auto max-w-6xl flex flex-col md:flex-row items-center gap-12 md:gap-20 justify-center">
 
-        {/* Ödül görseli */}
-        <div ref={imgRef} className="flex-shrink-0 w-48 md:w-64 lg:w-72 relative">
+        {/* Karşılama görseli */}
+        <div ref={imgRef} className="flex-shrink-0 w-64 md:w-80 lg:w-96 relative aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
           <Image
-            src="/images/odul.webp"
-            alt="Ödül"
-            width={320}
-            height={320}
-            className="object-contain w-full h-auto drop-shadow-xl"
+            src="/images/karsilama.jpg"
+            alt="Doğadan Kasap Mandıra"
+            fill
+            className="object-cover"
           />
         </div>
 

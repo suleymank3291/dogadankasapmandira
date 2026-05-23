@@ -13,31 +13,31 @@ import { GooeyText } from "@/components/ui/gooey-text-morphing";
  */
 const IMAGES_BASE = [
   {
-    src: "/images/etlikyaylakasabi_1629920256_2648285513519960057_39180567620_1.webp",
+    src: "/images/parallax-1.jpg",
     style: { top: "12%",    left: "9%",  width: "22.4vw", height: "59.3vh" },
     mobileStyle: { top: "15%", left: "5%", width: "40vw", height: "30vh" },
     delta: 1,
   },
   {
-    src: "/images/etlikyaylakasabi_1636185918_2700845699765988878_39180567620_1.jpg",
+    src: "/images/parallax-2.jpg",
     style: { top: "1%",     left: "45%", width: "23.4vw", height: "29.6vh" },
     mobileStyle: { top: "5%", left: "55%", width: "35vw", height: "20vh" },
     delta: 0.5,
   },
   {
-    src: "/images/etlikyaylakasabi_1644649384_2771842393604421646_39180567620_1.jpg",
+    src: "/images/parallax-3.jpg",
     style: { top: "-3%",    left: "76%", width: "20.8vw", height: "54.6vh" },
     mobileStyle: { top: "50%", left: "60%", width: "38vw", height: "35vh" },
     delta: 0.75,
   },
   {
-    src: "/images/etlikyaylakasabi_1661684832_2914746089249312712_39180567620_1.webp",
+    src: "/images/parallax-4.jpg",
     style: { bottom: "-5%", left: "36%", width: "20.1vw", height: "47.7vh" },
     mobileStyle: { bottom: "5%", left: "10%", width: "45vw", height: "35vh" },
     delta: 1,
   },
   {
-    src: "/images/etlikyaylakasabi_1663510893_2930064202811506642_39180567620_1.jpg",
+    src: "/images/parallax-5.jpg",
     style: { bottom: "-1%", left: "72%", width: "15.6vw", height: "41.7vh" },
     mobileStyle: { bottom: "15%", left: "65%", width: "30vw", height: "25vh" },
     delta: 1,

@@ -34,7 +34,7 @@ export default function Iletisim() {
             className="text-neutral-500 text-lg md:text-xl max-w-2xl"
           >
             Sorularınız, siparişleriniz veya özel talepleriniz için bize ulaşın.
-            Ankara'nın her yerine taze et ulaştırıyoruz.
+            Etimesgut ve çevresine paket servisimizle taze ürün ulaştırıyoruz.
           </motion.p>
         </div>
 
@@ -61,14 +61,17 @@ export default function Iletisim() {
             </div>
             <div className="bg-white p-10 rounded-[2.5rem] shadow-lg border border-neutral-200/50 flex flex-col gap-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
               <span className="text-xs font-black uppercase tracking-widest" style={{ color: "#BD2333" }}>Telefon</span>
-              <a href="tel:03123220606" className="text-neutral-700 font-bold text-2xl hover:text-primary transition-colors">
-                0 (312) 322 06 06
+              <a href="tel:05309183489" className="text-neutral-700 font-bold text-2xl hover:text-primary transition-colors">
+                0530 918 34 89
+              </a>
+              <a href="tel:05309183490" className="text-neutral-700 font-medium text-lg hover:text-primary transition-colors">
+                0530 918 34 90
               </a>
             </div>
             <div className="bg-white p-10 rounded-[2.5rem] shadow-lg border border-neutral-200/50 flex flex-col gap-4 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
               <span className="text-xs font-black uppercase tracking-widest" style={{ color: "#BD2333" }}>Sosyal Medya</span>
-              <a href="https://instagram.com/etlikyaylakasabi" target="_blank" className="text-neutral-700 font-bold text-2xl hover:text-primary transition-colors">
-                @etlikyaylakasabi
+              <a href="https://instagram.com/dogadankasap" target="_blank" className="text-neutral-700 font-bold text-2xl hover:text-primary transition-colors">
+                @dogadankasap
               </a>
             </div>
           </motion.div>

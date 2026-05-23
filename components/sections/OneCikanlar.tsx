@@ -5,15 +5,15 @@ import { motion, AnimatePresence } from "framer-motion";
 import { SITE } from "@/lib/config";
 
 const VIDEOLAR = [
-  { src: "/media/etlikyaylakasabi_1776076291_3874330842868928823_39180567620_1.mp4",  yazi: "Et, ustalığın ve titizliğin buluştuğu noktada hazırlanır." },
-  { src: "/media/etlikyaylakasabi_1776172390_3875135712140122026_39180567620_1.mp4",  yazi: "Doğru kesim, doğru lezzet demektir." },
-  { src: "/media/etlikyaylakasabi_1776501901_3877900972467043840_39180567620_1.mp4",  yazi: "Aynı et, farklı elde başka hikâye yazar." },
-  { src: "/media/etlikyaylakasabi_1776779815_3880231688286669663_39180567620_1.mp4",  yazi: "Taze et, saygının en saf halidir." },
-  { src: "/media/etlikyaylakasabi_1776930372_3881495377899876953_39180567620_1.mp4",  yazi: "Her kesim, yılların deneyimini taşır." },
-  { src: "/media/etlikyaylakasabi_1777138762_3883242658449761867_39180567620_1.mp4",  yazi: "Kalite, görünmeyende gizlidir." },
-  { src: "/media/etlikyaylakasabi_1777365068_3885140999819424416_39180567620_1.mp4",  yazi: "Lezzet bir sabah başlar, ustalıkla olgunlaşır." },
-  { src: "/media/etlikyaylakasabi_1777540707_3886614523006337878_39180567620_1.mp4",  yazi: "En iyi et, en iyi eller tarafından seçilir." },
-  { src: "/media/etlikyaylakasabi_1777704688_3887990715932395119_39180567620_1.mp4",  yazi: "Sofranızdaki her dilim, bir özenin ürünüdür." },
+  { src: "/media/dogadankasap_1732647451_3510023081901127384_45409078568.mp4",  yazi: "Tazelik bir tesadüf değil, bir ustalık işidir." },
+  { src: "/media/dogadankasap_1777726982_3888173815505622644_45409078568.mp4",  yazi: "Doğru kesim, doğru lezzet demektir." },
+  { src: "/media/dogadankasap_1778074078_3891087473470753935_45409078568.mp4",  yazi: "Liflerine göre ayrılmış et, sofranıza değer katar." },
+  { src: "/media/dogadankasap_1778508113_3894730087647045361_45409078568.mp4",  yazi: "Doğallık ve kalite, her parçada hissedilir." },
+  { src: "/media/dogadankasap_1778593478_3895443494582538562_45409078568.mp4",  yazi: "Her kesim, yılların deneyimini taşır." },
+  { src: "/media/dogadankasap_1778678685_3896160398754354633_45409078568.mp4",  yazi: "Siz şef olun, eti bize bırakın." },
+  { src: "/media/dogadankasap_1778776071_3896978353499475834_45409078568.mp4",  yazi: "Güvenle tüketebileceğiniz, lezzetiyle fark yaratan ürünler." },
+  { src: "/media/dogadankasap_1779194891_3900490481870667768_45409078568.mp4",  yazi: "En iyi et, en iyi eller tarafından seçilir." },
+  { src: "/media/dogadankasap_1779195185_3900493010071253460_45409078568.mp4",  yazi: "Sofranızdaki her dilim, bir özenin ürünüdür." },
 ];
 
 const N        = VIDEOLAR.length;           // 9
@@ -108,9 +108,9 @@ export default function OneCikanlar() {
 
       {/* Başlık */}
       <div className="text-center mb-12 px-6">
-        <a 
-          href={SITE.instagram} 
-          target="_blank" 
+        <a
+          href={SITE.instagram}
+          target="_blank"
           rel="noopener noreferrer"
           className="group flex flex-col items-center gap-1 mb-8"
         >
@@ -118,15 +118,15 @@ export default function OneCikanlar() {
             Bizi Instagram'dan Takip Edin
           </span>
           <span className="text-white font-serif italic text-xl md:text-2xl group-hover:scale-105 transition-transform">
-            @etlikyaylakasabi
+            @dogadankasap
           </span>
         </a>
 
         <p className="text-xs tracking-[0.2em] uppercase mb-3" style={{ color: "rgba(255,255,255,0.5)" }}>
-          Mutfaktan Sofraya
+          Tezgahtan Sofraya
         </p>
         <h2 className="font-serif text-4xl md:text-5xl font-bold text-white leading-tight">
-          Ellerin{" "}
+          Ustanın{" "}
           <span className="italic" style={{ color: "rgba(0,0,0,0.28)" }}>Anlattığı Lezzet</span>
         </h2>
       </div>

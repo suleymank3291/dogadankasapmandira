@@ -13,7 +13,7 @@ export default function Hero() {
 
       {/* Arka plan resmi */}
       <Image
-        src="/images/hero1.png"
+        src="/images/hero-ilk.png"
         alt={SITE.marka}
         fill
         priority
@@ -25,7 +25,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/25 to-black/75 pointer-events-none" />
 
       {/* Metin — ekranın üst-orta alanında, navbar + logoyu aşacak kadar alta konumlandı */}
-      <div className="absolute inset-x-0 top-1/2 -translate-y-[60%] md:-translate-y-[68%] flex flex-col items-center text-center px-6 pointer-events-none">
+      <div className="absolute inset-x-0 top-1/2 -translate-y-[48%] md:-translate-y-[55%] flex flex-col items-center text-center px-6 pointer-events-none">
         <p
           className="text-white/60 text-[10px] md:text-xs font-black tracking-[0.3em] uppercase mb-4 md:mb-5"
           style={{ fontFamily: "var(--font-josefin, sans-serif)" }}

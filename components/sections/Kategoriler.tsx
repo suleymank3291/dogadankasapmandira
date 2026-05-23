@@ -26,96 +26,96 @@ type UstKategori = {
 
 const KATEGORILER: UstKategori[] = [
   {
-    slug: "kirmizi-et",
-    isim: "Kırmızı Et",
+    slug: "kasap",
+    isim: "Kasap",
     layout: "image-left",
     altlar: [
       {
-        slug: "dry-aged",
-        navLabel: "Dry Aged & Steak",
-        baslik: "Dry Aged & Premium Steak",
+        slug: "premium-kesim",
+        navLabel: "Premium Kesim",
+        baslik: "Premium Kesimleri & Özel Et",
         icerik:
-          "Kasabın soğuk hücrelerinde günlerce dinlendirilen etler, lif lif yumuşarken içindeki tüm lezzeti derinleştirir. T-Bone, Dallas ve Antrikot — bıçak değer değmez fark edilir bu fark.",
+          "Tomahawk, T-Bone, dana antrikot, bonfile, lokum — her parça liflerine göre ayrılmış, ustanın bıçağıyla özenle hazırlanmış. Dana ve kuzu pirzoladan kuzu küşlemeye kadar kataloğumuzun en seçkin kesimleri burada.",
         altMetin:
-          "Özel bir akşam için sofranızı kurmadan önce bir kez deneyin. Geri dönüşü olmayan bir lezzet bu.",
-        gorsel: "/images/kategori/dry-aged-steak.webp",
+          "Siz şef olun, eti bize bırakın. Doğru kesim, doğru lezzet demektir.",
+        gorsel: "/images/katalog/dana-premium.jpg",
       },
       {
-        slug: "mangal-atesi",
-        navLabel: "Mangal Ateşi",
+        slug: "mangal-izgara",
+        navLabel: "Mangal & Izgara",
         baslik: "Mangal Ateşi — Izgaralıklar",
         icerik:
-          "Kuzu pirzola, antrikot, külbastı, şişlik etler. Doğru kesim, doğru kalınlık, doğru mermer dağılımı — ateşin üstünde izi çıkar, içi pembe kalır.",
+          "Bütün kuzu kafes, kuzu sarma şiş, kuzu lokum sarma, çöp şiş, baharat kaplamalı antrikot — ateşte kararırken içi pembe kalacak şekilde özel hazırlanan parçalar. Her şişte, her pirzolada ustanın emeği var.",
         altMetin:
-          "Bu hafta sonu misafir mi var? Mangalı yakın, gerisini biz hallettik.",
-        gorsel: "/images/kategori/kuzu-pirzola.webp",
+          "Mangalı yakın, gerisini biz hallettik. Konuklarınızı mahcup etmeyin.",
+        gorsel: "/images/katalog/kuzu-mangal.jpg",
       },
       {
-        slug: "kofte-sucuk",
-        navLabel: "Köfte & Sucuk",
-        baslik: "Kasabın Köfteleri & Sucuk",
+        slug: "kiyma-kofte",
+        navLabel: "Kıyma & Köfte",
+        baslik: "Kasabın Kıyması & Köfteleri",
         icerik:
-          "İnegöl, kaşarlı, kasap köftesi ve ev yapımı sucuk — tamamı bizim özel baharatımızla, sabah yoğrulan taze kıymadan. Hazır köfte miydi demeyin, bir tadın.",
+          "Kasap köftesi, İnegöl köfte, Adana köfte — tamamı taze hazırlanmış. Dana kıyma, kuşbaşı ve sote için günlük kesilen et, istediğiniz gramajda hazır. Hazır köfte miydi demeyin, bir tadın.",
         altMetin:
-          "Çocuklar için, hızlı bir akşam yemeği için ya da sırf kendinizi şımartmak için. Her lokmada emeğimiz var.",
-        gorsel: "/images/kategori/kofte-sucuk.webp",
+          "Her lokmada emeğimiz var. Tadınca farkı hemen anlarsınız.",
+        gorsel: "/images/katalog/dana-kofte.jpg",
       },
       {
-        slug: "ev-yemeklik",
-        navLabel: "Ev Yemeklik",
-        baslik: "Günlük Ev Yemeklik",
+        slug: "sarkuteri",
+        navLabel: "Şarküteri",
+        baslik: "Şarküteri — Pastırma & Kuru Et",
         icerik:
-          "Kıyma, kuşbaşı, sote, kemikli et — evin eksiği neyse biz buradayız. Her sabah taze gelen parçalardan istediğiniz gramajda, kasap kesimi.",
+          "Dilimli pastırma, çemenli blok pastırma, kasap sucuğu, dana kavurma, kuru et, füme kontrafile, Kafkas usulü kuru et — her biri geleneksel yöntemlerle hazırlanmış. Soğuk kesim tahtasına dizilmiş lezzetler sofranıza değer katıyor.",
         altMetin:
-          "Pazarda zaman kaybetmeyin. Sabah sipariş verin, akşam sofranızda taze et olsun.",
-        gorsel: "/images/kategori/gunluk-et.webp",
+          "Bir tabak şarküteri, en güzel sohbet sofrasını böyle tamamlar.",
+        gorsel: "/images/katalog/sarkuteri-pastirma.jpg",
       },
     ],
   },
   {
-    slug: "beyaz-et",
-    isim: "Beyaz Et",
+    slug: "mandira",
+    isim: "Mandıra",
     layout: "image-right",
     altlar: [
       {
-        slug: "mangallik-izgara",
-        navLabel: "Mangallık & Izgara",
-        baslik: "Mangallık & Izgara",
+        slug: "peynir-cesitleri",
+        navLabel: "Peynir Çeşitleri",
+        baslik: "Yöresel Peynir Çeşitleri",
         icerik:
-          "Kanat, kelebek, kemiksiz ızgara tava, tavuk şiş — ateşte kararıp kokusu etrafa yayılsın diye özel hazırlanmış parçalar. Derisini altın sarısına çevirenler için.",
+          "Mezre Tulum Peyniri, Kars Göbek Kaşarı, Atalay Beyaz Peynir, Mihaliç Mezre Peyniri, çörek otlu peynir, baharatlı peynir, eski kaşar — doğrudan üreticilerden gelen, katkısız, doğal sütten yapılmış yöresel peynirler.",
         altMetin:
-          "Mangal kurmadan önce et seçin — geri kalanı zaten kolay.",
-        gorsel: "/images/kategori/tavuk-kanat.webp",
+          "Sofranızın tamamlayıcısı, sabahın vazgeçilmezi. Bir kez tadın, farkı anlarsınız.",
+        gorsel: "/images/katalog/mandira-peynir.jpg",
       },
       {
-        slug: "marine-lezzetler",
-        navLabel: "Marine Lezzetler",
-        baslik: "Marine & Soslu Lezzetler",
+        slug: "sut-yogurt",
+        navLabel: "Süt & Yoğurt",
+        baslik: "Doğal Süt & Yoğurt Ürünleri",
         icerik:
-          "Köri, barbekü, kekik — kasapta marine edilmiş, tavaya atmaya hazır. Sosun içine sinmiş lezzet, kendiniz yapmaya çalışınca hep bir şeylerin eksik kaldığını hissedersiniz. Biz zaten yaptık.",
+          "Koyun yoğurdu, manda yoğurdu, Başkent Jersey sütü (3 L), arı sütü — katkısız, doğal yöntemlerle üretilen süt ürünleri. Sabah kahvaltı sofranızı taçlandıracak, gerçek doğal lezzeti hissettiren ürünler.",
         altMetin:
-          "Zamanınız mı yok? Tepsiye dök, fırına ver — 35 dakika sonra sofrada.",
-        gorsel: "/images/kategori/marine-tavuk.webp",
+          "Gerçek tadı bir kez deneyin, marketten alınanla farkını hemen görürsünüz.",
+        gorsel: "/images/katalog/mandira-yogurt.jpg",
       },
       {
-        slug: "tencere-sote",
-        navLabel: "Tencere & Sote",
-        baslik: "Günlük Tencere & Sote",
+        slug: "recel-tatlilar",
+        navLabel: "Reçel & Tatlılar",
+        baslik: "Reçel, Helva & Tatlılar",
         icerik:
-          "Kuşbaşı doğranmış tavuk, sote eti, haşlamalık baget, çorbalık sırt. Sotelemelik ince dilimler, çorbaya girecek parçalar, sulu yemek için tam doğrulmuş etler — her biri ayrı ayrı hazır.",
+          "Antalya Reçelcisi'nden süt reçeli, vişne, kayısı ve çilek reçeli; Gerede Yüksel'den sade ve kakaolu tahin helvası, aşure — her biri doğallığın ve geleneksel ustalığın buluştuğu tatlar.",
         altMetin:
-          "Akşam yemeği planınız ne olursa olsun, doğru kesim burada sizi bekliyor.",
-        gorsel: "/images/kategori/tavuk-sote.webp",
+          "Tatlı bir son dokunuş, sofranızı tamamlar. Kahvaltıdan tatlı saatine her anda.",
+        gorsel: "/images/katalog/mandira-recel.jpg",
       },
       {
-        slug: "firinlik",
-        navLabel: "Fırınlık",
-        baslik: "Fırınlık & Bütün Lezzetler",
+        slug: "bal-yoresel",
+        navLabel: "Bal & Yöresel",
+        baslik: "Bal, Pekmez & Yöresel Ürünler",
         icerik:
-          "Bütün fırınlık piliç, kalçalı but, fırın torbasında pişmeye hazır baharatlı tavuk. Pazar öğleni fırından çıkan o kokunun sırrı büyük ölçüde doğru etten geçiyor.",
+          "Doğacan Karakovan balı, Kehribal Bitlis süzme balı, keçiboynuzu pekmezi, andız pekmezi, kızılcık pekmezi, karadut özü — doğanın sunduğu en saf tatlar. Bakliyat, baharat, meyve suları ve zeytinlerimizle sofranız zenginleşiyor.",
         altMetin:
-          "Aile sofrasını hazırlarken zamandan kazanın — eti alın, fırına verin, kokuyu siz yapın.",
-        gorsel: "/images/kategori/firinlik-pilis.webp",
+          "Sofranızda Doğadan bir köşe. Her öğünde doğallığı hissedin.",
+        gorsel: "/images/katalog/diger-bal.jpg",
       },
     ],
   },
@@ -241,28 +241,28 @@ export default function Kategoriler() {
         <div className="w-full flex justify-center items-center pt-16 pb-6 z-30">
           <div className="flex items-center gap-10 md:gap-16">
 
-            {/* Sol: Kırmızı Et */}
+            {/* Sol: Kasap */}
             <button
-              onClick={() => goToKat("kirmizi-et")}
-              className={navBtn(aktifKat === "kirmizi-et")}
+              onClick={() => goToKat("kasap")}
+              className={navBtn(aktifKat === "kasap")}
             >
-              Kırmızı Et
+              Kasap
             </button>
 
-            {/* Merkez: E logosu */}
+            {/* Merkez: DOĞADAN rozeti */}
             <div
-              className="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center shadow-lg flex-shrink-0"
+              className="px-5 py-3 flex items-center justify-center shadow-lg flex-shrink-0 rounded"
               style={{ backgroundColor: "#BD2333" }}
             >
-              <span className="text-white font-serif font-black text-2xl md:text-3xl leading-none">E</span>
+              <span className="text-white font-serif font-black text-sm md:text-base tracking-widest leading-none">DOĞADAN</span>
             </div>
 
-            {/* Sağ: Beyaz Et */}
+            {/* Sağ: Mandıra */}
             <button
-              onClick={() => goToKat("beyaz-et")}
-              className={navBtn(aktifKat === "beyaz-et")}
+              onClick={() => goToKat("mandira")}
+              className={navBtn(aktifKat === "mandira")}
             >
-              Beyaz Et
+              Mandıra
             </button>
           </div>
         </div>

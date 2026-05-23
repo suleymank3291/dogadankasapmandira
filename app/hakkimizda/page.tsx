@@ -11,7 +11,7 @@ export default function Hakkimizda() {
         className="min-h-screen flex flex-col items-center pt-[120px] md:pt-[160px] overflow-hidden"
         style={{ backgroundColor: "#F5F0E8" }}
       >
-        {/* Bölüm 1: Ödül - Sol Resim Sağ Yazı */}
+        {/* Bölüm 1: Sol Resim Sağ Yazı */}
         <section className="w-full max-w-[1800px] px-4 md:px-8 mb-32">
           <div className="flex flex-col lg:flex-row items-center gap-16 md:gap-24">
             <motion.div
@@ -19,11 +19,11 @@ export default function Hakkimizda() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="w-full lg:w-1/2 relative aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white"
+              className="w-full lg:w-[38%] relative aspect-square rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white flex-shrink-0"
             >
               <Image
-                src="/images/odul.webp"
-                alt="2025 Yılı Enleri Ödül Töreni"
+                src="/images/hakkimizda-1.jpg"
+                alt="Doğadan Kasap Mandıra"
                 fill
                 className="object-cover"
               />
@@ -36,48 +36,54 @@ export default function Hakkimizda() {
               transition={{ duration: 0.8 }}
               className="w-full lg:w-1/2 flex flex-col"
             >
-              <h2 className="font-serif text-primary text-sm font-black uppercase tracking-[0.3em] mb-6">Başarı Hikayemiz</h2>
+              <h2 className="font-serif text-primary text-sm font-black uppercase tracking-[0.3em] mb-6">Hikayemiz</h2>
               <h1 className="font-serif text-5xl md:text-7xl font-bold mb-10 leading-[1.1] tracking-tight">
-                Ankara'nın <span className="text-primary italic">Zirvesinde</span> Bir Gurur Gecesi
+                Doğallığın ve{" "}
+                <span className="text-primary italic">Ustalığın</span>{" "}
+                Buluştuğu Adres
               </h1>
               <div className="space-y-6 text-neutral-700 text-lg md:text-xl leading-relaxed font-light">
                 <p>
-                  Hilton Garden Inn Ankara'nın büyüleyici atmosferinde gerçekleşen <strong className="text-primary font-bold italic">"2025 Yılı Enleri"</strong> ödül töreninde, 
-                  Etlik Yayla Kasabı olarak yılın en başarılı markaları arasında yer almanın haklı gururunu yaşadık. 
-                  332+ Reklam ve PR Ajansı tarafından düzenlenen, Emrah Yılmaz'ın organizatörlüğünde hayat bulan bu muhteşem gece, 
-                  iş ve sanat dünyasının devlerini bir araya getirdi.
+                  Etimesgut Bağlıca'da kurduğumuz{" "}
+                  <strong className="text-primary font-bold italic">Doğadan Kasap Mandıra</strong>, yılların
+                  birikimini özenli kesim teknikleriyle bir araya getiriyor. Tazelik bizim için bir tesadüf
+                  değil, bir ustalık işidir — her sabah bu inançla tezgahı açıyoruz.
                 </p>
                 <p>
-                  Nefise Karatay ve Kadir Çöpdemir'in eşsiz sunumlarıyla renklenen gecede, sahnede ismimiz yankılanırken sadece bir işletme olarak değil, 
-                  yıllardır verdiğimiz <span className="text-primary font-semibold underline decoration-2 underline-offset-4">hijyen, tazelik ve güven</span> sözünün 
-                  karşılığını aldığımızı hissettik. Nuri Alço'dan Wilma Elles'e kadar pek çok değerli ismin tanıklık ettiği bu tören, 
-                  Etlik Yayla Kasabı'nın sadece bir semt kasabı değil, Ankara'nın <span className="text-primary italic">gastronomi elçisi</span> olduğunun tescili niteliğindeydi.
+                  Kasap bölümümüzde{" "}
+                  <span className="text-primary font-semibold underline decoration-2 underline-offset-4">
+                    günlük taze, özenle seçilmiş
+                  </span>{" "}
+                  etler sunuyoruz. Balıkesir'den getirdiğimiz süt kuzudan hazırladığımız koçbaşı
+                  spesiyalimiz başta olmak üzere her ürün, güvenle tüketebileceğiniz kalitede sofranıza
+                  ulaşıyor.
                 </p>
                 <p>
-                  Bu ödül, sadece bizim değil; her sabah kapımızı çalan, sofrasını bize emanet eden siz değerli müşterilerimizindir. 
-                  Geleneksel kasaplık sanatını modern standartlarla birleştirerek, Ankara'nın kalbinde en iyiyi sunmaya devam edeceğiz.
+                  Mandıra bölümümüzde ise peynir çeşitleri, doğal tereyağları, zeytin çeşitleri, pastırma,
+                  sucuk, kuru et ve daha pek çok yöresel ürün sizleri bekliyor. Doğallık, kalite anlayışı ve
+                  gerçek lezzet — hepsi bir arada, tek adreste.
                 </p>
               </div>
             </motion.div>
           </div>
         </section>
 
-        {/* Bölüm 2: Full Width Resim */}
+        {/* Bölüm 2: Full Width Resim (Orta) */}
         <section className="w-full h-[60vh] md:h-[80vh] relative mb-32 group overflow-hidden">
           <Image
             src="/images/hero.jpg"
-            alt="Etlik Yayla Kasabı Mağaza"
+            alt="Doğadan Kasap Mandıra Mağaza"
             fill
             className="object-cover transition-transform duration-1000 group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-             <div className="border-2 border-white/50 p-10 backdrop-blur-sm">
-                <p className="text-white font-serif text-4xl md:text-6xl font-bold tracking-[0.2em] uppercase">Ustalık & Tutku</p>
-             </div>
+            <div className="border-2 border-white/50 p-10 backdrop-blur-sm">
+              <p className="text-white font-serif text-4xl md:text-6xl font-bold tracking-[0.2em] uppercase">Ustalık & Doğallık</p>
+            </div>
           </div>
         </section>
 
-        {/* Bölüm 3: Etin Jönü - Sağ Resim Sol Yazı */}
+        {/* Bölüm 3: Sağ Resim Sol Yazı */}
         <section className="w-full max-w-[1800px] px-4 md:px-8 mb-32">
           <div className="flex flex-col-reverse lg:flex-row items-center gap-16 md:gap-24">
             <motion.div
@@ -87,26 +93,30 @@ export default function Hakkimizda() {
               transition={{ duration: 0.8 }}
               className="w-full lg:w-1/2 flex flex-col"
             >
-              <h2 className="font-serif text-primary text-sm font-black uppercase tracking-[0.3em] mb-6">Karakterin Sanatı</h2>
+              <h2 className="font-serif text-primary text-sm font-black uppercase tracking-[0.3em] mb-6">Kalite Anlayışımız</h2>
               <h1 className="font-serif text-5xl md:text-7xl font-bold mb-10 leading-[1.1] tracking-tight">
-                Etin <span className="text-primary italic">Jönü:</span> Oğulcan Genç
+                Güvenin{" "}
+                <span className="text-primary italic">Tek Adresi</span>
               </h1>
               <div className="space-y-6 text-neutral-700 text-lg md:text-xl leading-relaxed font-light">
                 <p>
-                  Kasaplık sadece bir meslek değil, nesiller boyu aktarılan bir disiplin ve estetik anlayışıdır. 
-                  Bu geleneğin modern temsilcisi, markamızın vizyoner ismi <strong className="text-primary font-bold uppercase tracking-wider">Oğulcan Genç</strong>, 
-                  kasaplık zanaatına getirdiği <span className="italic">"jön"</span> duruşuyla sektörde yeni bir dönem başlatmıştır.
+                  Kasaplık sadece bir meslek değil, nesiller boyu aktarılan bir disiplin ve estetik anlayışıdır.
+                  Her parça eti liflerine göre ayırırken, en doğru kesim tekniğini uygulamayı{" "}
+                  <span className="italic text-primary font-semibold">kalite sözümüzün</span> bir gereği olarak
+                  görüyoruz.
                 </p>
                 <p>
-                  Bıçağın metalle olan dansından, etin en doğru liflerinden ayrılmasına kadar her süreci bir sanatçı titizliğiyle yöneten Oğulcan Genç, 
-                  geleneksel ustalığı modern gastronomi trendleriyle harmanlıyor. Onun için her parça et, bir şaheserin başlangıcıdır. 
-                  Tezgaha koyduğu her ürünün arkasında, <span className="text-primary font-semibold italic">kaliteye duyulan sarsılmaz bir sadakat</span> yatar.
+                  Paket servisimizle Etimesgut ve çevresine hızla ulaştırıyoruz. WhatsApp üzerinden sipariş
+                  verebilir, aynı gün teslim alabilirsiniz. Doğallık ve güven ararken çok uzağa gitmenize gerek
+                  yok —{" "}
+                  <span className="text-primary font-bold italic underline decoration-primary/30">
+                    Doğadan her zaman burada
+                  </span>
+                  .
                 </p>
                 <p>
-                  Sosyal medyada ve günlük işleyişte <span className="text-primary font-bold italic underline decoration-primary/30">"Etin Jönü"</span> lakabıyla tanınan Oğulcan, 
-                  kasaplık mesleğinin itibarını yukarı taşımayı ve genç nesillere bu zanaatın ne kadar derin bir bilgi birikimi gerektirdiğini göstermeyi görev edinmiştir. 
-                  Etlik Yayla Kasabı'nın dinamizmini ve estetik anlayışını temsil eden Oğulcan Genç, tezgahın arkasında değil, 
-                  kalitenin tam kalbinde yer almaktadır.
+                  Yılların ustalığı, doğru kesim teknikleri ve güven bir araya geliyor. Her parça; lezzetiyle,
+                  tazeliğiyle ve kalitesiyle sofranıza değer katmak için hazırlanıyor.
                 </p>
               </div>
             </motion.div>
@@ -116,11 +126,11 @@ export default function Hakkimizda() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="w-full lg:w-1/2 relative aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white"
+              className="w-full lg:w-[38%] relative aspect-square rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white flex-shrink-0"
             >
               <Image
-                src="/images/etin jonu.webp"
-                alt="Oğulcan Genç - Etin Jönü"
+                src="/images/hakkimizda-2.jpg"
+                alt="Doğadan Kasap Mandıra Ürünleri"
                 fill
                 className="object-cover"
               />

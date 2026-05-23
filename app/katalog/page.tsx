@@ -19,37 +19,50 @@ const KATEGORILER: Kategori[] = [
     isim: "Dana Eti",
     altGruplar: [
       {
-        baslik: "Premium Dana Kesimleri",
+        baslik: "Premium Kesimleri",
         gorselSol: true,
-        gorsel: "https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=800",
+        gorsel: "/images/katalog/dana-premium.jpg",
         urunler: [
-          { isim: "Dana Antrikot (1 kg)",  fiyat: "1.790,00 TL" },
-          { isim: "Dana Bonfile (1 kg)",   fiyat: "3.100,00 TL" },
-          { isim: "Dana Lokum (1 kg)",     fiyat: "2.950,00 TL" },
-          { isim: "Dana Kontrfile (1 kg)", fiyat: "1.950,00 TL" },
-          { isim: "Dana T-Bone (1 kg)",    fiyat: "2.200,00 TL" },
+          { isim: "Dana Antrikot (1 kg)",     fiyat: "–" },
+          { isim: "Dana Bonfile (1 kg)",       fiyat: "–" },
+          { isim: "Dana Lokum / Küşleme (1 kg)", fiyat: "–" },
+          { isim: "Dana Kontrfile (1 kg)",     fiyat: "–" },
+          { isim: "Tomahawk Steak (adet)",     fiyat: "–" },
+          { isim: "Dana T-Bone (1 kg)",        fiyat: "–" },
         ],
       },
       {
-        baslik: "Günlük Dana Yemeklik",
+        baslik: "Mangallık & Izgara",
         gorselSol: false,
-        gorsel: "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=800",
+        gorsel: "/images/katalog/dana-mangal.jpg",
         urunler: [
-          { isim: "Dana Kıyma (1 kg)",      fiyat: "890,00 TL"  },
-          { isim: "Dana Kuşbaşı (1 kg)",    fiyat: "1.100,00 TL" },
-          { isim: "Dana Sote (1 kg)",       fiyat: "1.050,00 TL" },
-          { isim: "Dana Haşlamalık (1 kg)", fiyat: "750,00 TL"  },
-          { isim: "Dana Kemikli (1 kg)",    fiyat: "720,00 TL"  },
+          { isim: "Baharat Kaplamalı Antrikot (1 kg)", fiyat: "–" },
+          { isim: "Kekikli Dilimli Antrikot (1 kg)",   fiyat: "–" },
+          { isim: "Dana Biftek (1 kg)",                fiyat: "–" },
+          { isim: "Dana Şiş (1 kg)",                   fiyat: "–" },
+          { isim: "Dana Külbastı (1 kg)",               fiyat: "–" },
         ],
       },
       {
-        baslik: "Dana Mangallık",
+        baslik: "Günlük Ev Yemeklik",
         gorselSol: true,
-        gorsel: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800",
+        gorsel: "/images/katalog/dana-yemeklik.jpg",
         urunler: [
-          { isim: "Dana Biftek (1 kg)",   fiyat: "1.850,00 TL" },
-          { isim: "Dana Şiş (1 kg)",      fiyat: "1.200,00 TL" },
-          { isim: "Dana Külbastı (1 kg)", fiyat: "1.300,00 TL" },
+          { isim: "Dana Kıyma (1 kg)",      fiyat: "–" },
+          { isim: "Dana Kuşbaşı (1 kg)",    fiyat: "–" },
+          { isim: "Dana Sote (1 kg)",       fiyat: "–" },
+          { isim: "Dana Haşlamalık (1 kg)", fiyat: "–" },
+          { isim: "Dana Kemikli (1 kg)",    fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Köfte & Hazır Ürünler",
+        gorselSol: false,
+        gorsel: "/images/katalog/dana-kofte.jpg",
+        urunler: [
+          { isim: "Kasap Köftesi (1 kg)", fiyat: "–" },
+          { isim: "İnegöl Köfte (1 kg)", fiyat: "–" },
+          { isim: "Adana Köfte (1 kg)",  fiyat: "–" },
         ],
       },
     ],
@@ -59,25 +72,26 @@ const KATEGORILER: Kategori[] = [
     isim: "Kuzu Eti",
     altGruplar: [
       {
-        baslik: "Kuzu Özel Kesimleri",
+        baslik: "Özel Kesimleri",
         gorselSol: true,
-        gorsel: "https://images.unsplash.com/photo-1603048297172-c92544798d5a?q=80&w=800",
+        gorsel: "/images/katalog/kuzu-ozel.jpg",
         urunler: [
-          { isim: "Kuzu Pirzola (1 kg)", fiyat: "2.850,00 TL" },
-          { isim: "Kuzu Rack (1 kg)",    fiyat: "3.200,00 TL" },
-          { isim: "Kuzu Lokum (1 kg)",   fiyat: "2.700,00 TL" },
-          { isim: "Kuzu Bonfile (1 kg)", fiyat: "3.100,00 TL" },
+          { isim: "Kuzu Pirzola (1 kg)",        fiyat: "–" },
+          { isim: "Kuzu Bonfile / Küşleme (1 kg)", fiyat: "–" },
+          { isim: "Kuzu Lokum (1 kg)",           fiyat: "–" },
+          { isim: "Kuzu Külbastı (1 kg)",        fiyat: "–" },
         ],
       },
       {
-        baslik: "Kuzu Yemeklik",
+        baslik: "Sarma Şiş & Mangallık",
         gorselSol: false,
-        gorsel: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=800",
+        gorsel: "/images/katalog/kuzu-mangal.jpg",
         urunler: [
-          { isim: "Kuzu Kol (1 kg)",   fiyat: "1.400,00 TL" },
-          { isim: "Kuzu But (1 kg)",   fiyat: "1.350,00 TL" },
-          { isim: "Kuzu Kıyma (1 kg)", fiyat: "1.250,00 TL" },
-          { isim: "Kuzu Şiş (1 kg)",   fiyat: "1.500,00 TL" },
+          { isim: "Kuzu Sarma Şiş (adet)",  fiyat: "–" },
+          { isim: "Kuzu Lokum Sarma (adet)", fiyat: "–" },
+          { isim: "Kuzu Beyti Sarma (adet)", fiyat: "–" },
+          { isim: "Kuzu Çöp Şiş (adet)",    fiyat: "–" },
+          { isim: "Kuzu Kıyma (1 kg)",       fiyat: "–" },
         ],
       },
     ],
@@ -91,10 +105,10 @@ const KATEGORILER: Kategori[] = [
         gorselSol: true,
         gorsel: "https://images.unsplash.com/photo-1587593810167-a84920ea0781?q=80&w=800",
         urunler: [
-          { isim: "Tavuk Göğsü (1 kg)",    fiyat: "450,00 TL" },
-          { isim: "Tavuk Pirzola (1 kg)",   fiyat: "520,00 TL" },
-          { isim: "Tavuk Kanat (1 kg)",     fiyat: "380,00 TL" },
-          { isim: "Kelebek Tavuk (1 kg)",   fiyat: "490,00 TL" },
+          { isim: "Tavuk Göğsü (1 kg)",  fiyat: "–" },
+          { isim: "Tavuk Pirzola (1 kg)", fiyat: "–" },
+          { isim: "Tavuk Kanat (1 kg)",   fiyat: "–" },
+          { isim: "Kelebek Tavuk (1 kg)", fiyat: "–" },
         ],
       },
       {
@@ -102,10 +116,100 @@ const KATEGORILER: Kategori[] = [
         gorselSol: false,
         gorsel: "https://images.unsplash.com/photo-1606728035253-49e8a23146de?q=80&w=800",
         urunler: [
-          { isim: "Marine Tavuk Şiş (1 kg)", fiyat: "580,00 TL" },
-          { isim: "Köri Marine (1 kg)",      fiyat: "600,00 TL" },
-          { isim: "Fırınlık Piliç (1 kg)",   fiyat: "620,00 TL" },
-          { isim: "Barbekü Kanat (1 kg)",    fiyat: "550,00 TL" },
+          { isim: "Marine Tavuk Şiş (1 kg)", fiyat: "–" },
+          { isim: "Köri Marine (1 kg)",      fiyat: "–" },
+          { isim: "Fırınlık Piliç (1 kg)",   fiyat: "–" },
+          { isim: "Barbekü Kanat (1 kg)",    fiyat: "–" },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sarkuteri",
+    isim: "Şarküteri",
+    altGruplar: [
+      {
+        baslik: "Kuru Et & Füme Ürünler",
+        gorselSol: true,
+        gorsel: "/images/katalog/sarkuteri-kurmet.jpg",
+        urunler: [
+          { isim: "Atıştırmalık Et Çubukları", fiyat: "–" },
+          { isim: "Kuru Et",                   fiyat: "–" },
+          { isim: "Kafkas Usulü Kuru Et",       fiyat: "–" },
+          { isim: "Füme Kontrafile",            fiyat: "–" },
+          { isim: "Füme Dana Cotto",            fiyat: "–" },
+          { isim: "Karabiberli Roastbeef",      fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Pastırma, Sucuk & Kavurma",
+        gorselSol: false,
+        gorsel: "/images/katalog/sarkuteri-pastirma.jpg",
+        urunler: [
+          { isim: "Dilimli Pastırma",        fiyat: "–" },
+          { isim: "Çemenli Blok Pastırma",   fiyat: "–" },
+          { isim: "Kasap Sucuğu",            fiyat: "–" },
+          { isim: "Dana Kavurma",            fiyat: "–" },
+          { isim: "Küçük Baş Kavurma",       fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Sakatat Çeşitleri",
+        gorselSol: true,
+        gorsel: "/images/katalog/sarkuteri-sakatat.jpg",
+        urunler: [
+          { isim: "Pöç / Sığır Kuyruğu", fiyat: "–" },
+          { isim: "Kuzu Kelle",           fiyat: "–" },
+          { isim: "Dil",                  fiyat: "–" },
+          { isim: "İşkembe",              fiyat: "–" },
+          { isim: "Yürek",                fiyat: "–" },
+          { isim: "İlikli Kemik",         fiyat: "–" },
+          { isim: "Paça",                 fiyat: "–" },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "mandira",
+    isim: "Mandıra",
+    altGruplar: [
+      {
+        baslik: "Peynir Çeşitleri",
+        gorselSol: true,
+        gorsel: "/images/katalog/mandira-peynir.jpg",
+        urunler: [
+          { isim: "Mezre Tulum Peyniri",   fiyat: "–" },
+          { isim: "Kars Göbek Kaşarı",     fiyat: "–" },
+          { isim: "Atalay Beyaz Peynir",   fiyat: "–" },
+          { isim: "Mihaliç Mezre Peyniri", fiyat: "–" },
+          { isim: "Çörek Otlu Peynir",     fiyat: "–" },
+          { isim: "Baharatlı Peynir",      fiyat: "–" },
+          { isim: "Eski Kaşar",            fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Süt, Yoğurt & Kaymak",
+        gorselSol: false,
+        gorsel: "/images/katalog/mandira-yogurt.jpg",
+        urunler: [
+          { isim: "Koyun Yoğurdu",      fiyat: "–" },
+          { isim: "Manda Yoğurdu",      fiyat: "–" },
+          { isim: "Jersey Süt (3 L)",   fiyat: "–" },
+          { isim: "Arı Sütü",           fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Reçel & Tatlılar",
+        gorselSol: true,
+        gorsel: "/images/katalog/mandira-recel.jpg",
+        urunler: [
+          { isim: "Süt Reçeli",           fiyat: "–" },
+          { isim: "Vişne Reçeli",         fiyat: "–" },
+          { isim: "Kayısı Reçeli",        fiyat: "–" },
+          { isim: "Çilek Reçeli",         fiyat: "–" },
+          { isim: "Sade Tahin Helvası",   fiyat: "–" },
+          { isim: "Kakaolu Tahin Helvası", fiyat: "–" },
+          { isim: "Aşure",                fiyat: "–" },
         ],
       },
     ],
@@ -115,24 +219,95 @@ const KATEGORILER: Kategori[] = [
     isim: "Diğer",
     altGruplar: [
       {
-        baslik: "Köfte & Sucuk",
+        baslik: "Bal & Pekmez",
         gorselSol: true,
-        gorsel: "https://images.unsplash.com/photo-1593504049359-74330189a345?q=80&w=800",
+        gorsel: "/images/katalog/diger-bal.jpg",
         urunler: [
-          { isim: "Kasap Köftesi (1 kg)", fiyat: "1.400,00 TL" },
-          { isim: "İnegöl Köfte (1 kg)", fiyat: "1.350,00 TL" },
-          { isim: "Adana Köfte (1 kg)",  fiyat: "1.300,00 TL" },
-          { isim: "Sucuk (1 kg)",        fiyat: "1.600,00 TL" },
+          { isim: "Doğacan Doğal Petekli Çiçek Balı", fiyat: "–" },
+          { isim: "Doğacan Petek Bal",                 fiyat: "–" },
+          { isim: "Kehribal Bitlis Süzme Bal",         fiyat: "–" },
+          { isim: "Keçiboynuzu / Harnup Pekmezi",      fiyat: "–" },
+          { isim: "Andız Pekmezi",                     fiyat: "–" },
+          { isim: "Kızılcık Pekmezi",                  fiyat: "–" },
+          { isim: "Karadut Özü",                       fiyat: "–" },
         ],
       },
       {
-        baslik: "Şarküteri",
+        baslik: "Baharat & Çeşni",
         gorselSol: false,
-        gorsel: "https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?q=80&w=800",
+        gorsel: "/images/katalog/diger-baharat.jpg",
         urunler: [
-          { isim: "Pastırma (1 kg)",           fiyat: "2.200,00 TL" },
-          { isim: "Dana Kavurma (1 kg)",        fiyat: "2.500,00 TL" },
-          { isim: "Küçük Baş Kavurma (1 kg)",  fiyat: "2.350,00 TL" },
+          { isim: "Hayfene Hava, Su, Ateş, Toprak",  fiyat: "–" },
+          { isim: "Makarna & Pizza Baharatı",          fiyat: "–" },
+          { isim: "Et Çeşnisi",                       fiyat: "–" },
+          { isim: "Tavuk Çeşnisi",                    fiyat: "–" },
+          { isim: "Pul Biber",                        fiyat: "–" },
+          { isim: "Himalaya Tuzu / Deniz Tuzu",       fiyat: "–" },
+          { isim: "Tane Karabiber",                   fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Doğal Yağlar & Özler",
+        gorselSol: true,
+        gorsel: "/images/katalog/diger-yaglar.jpg",
+        urunler: [
+          { isim: "Sarı Kantaron Yağı",        fiyat: "–" },
+          { isim: "Katkısız Çörekotu Yağı",   fiyat: "–" },
+          { isim: "Organik Nar Ekşisi",        fiyat: "–" },
+          { isim: "Kozalak Şurubu",            fiyat: "–" },
+          { isim: "Organik Üzüm Sirkesi",      fiyat: "–" },
+          { isim: "Katkısız Enginar Sirkesi",  fiyat: "–" },
+          { isim: "Alıç Sirkesi",              fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Fındık Ezmesi & Tahin",
+        gorselSol: false,
+        gorsel: "/images/katalog/diger-findik.jpg",
+        urunler: [
+          { isim: "Atomella Antep Fıstık Ezmesi",    fiyat: "–" },
+          { isim: "Tadibu Kakaolu Fındık Ezmesi",    fiyat: "–" },
+          { isim: "Tadibu Parçacıklı Fındık Ezmesi", fiyat: "–" },
+          { isim: "Pinduk Kavrulmuş İç Fındık",      fiyat: "–" },
+          { isim: "Tahin",                            fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Organik Bakliyat & Tahıl",
+        gorselSol: true,
+        gorsel: "/images/katalog/diger-bakliyat.jpg",
+        urunler: [
+          { isim: "Nohut",           fiyat: "–" },
+          { isim: "Kuru Fasulye",    fiyat: "–" },
+          { isim: "Yeşil Mercimek",  fiyat: "–" },
+          { isim: "Kırmızı Mercimek", fiyat: "–" },
+          { isim: "Sarı Mercimek",   fiyat: "–" },
+          { isim: "Köftelik Bulgur", fiyat: "–" },
+          { isim: "Pilavlık Bulgur", fiyat: "–" },
+          { isim: "Patlak Mısır",    fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Meyve Suları & Şerbetler",
+        gorselSol: false,
+        gorsel: "/images/katalog/diger-meyvesuyu.jpg",
+        urunler: [
+          { isim: "BenOrganic Portakal Suyu",       fiyat: "–" },
+          { isim: "BenOrganic Elma Suyu",            fiyat: "–" },
+          { isim: "BenOrganic Kırmızı Meyve Mix",   fiyat: "–" },
+          { isim: "BenOrganic Yeşil Sebze",          fiyat: "–" },
+          { isim: "Rifat Minare Demirhindi Şerbeti", fiyat: "–" },
+          { isim: "Sultan Şerbeti",                  fiyat: "–" },
+          { isim: "Şıra",                            fiyat: "–" },
+        ],
+      },
+      {
+        baslik: "Zeytin & Turşu",
+        gorselSol: true,
+        gorsel: "/images/katalog/diger-zeytin.jpg",
+        urunler: [
+          { isim: "Ören Sofralık Kırma Yeşil Zeytin", fiyat: "–" },
+          { isim: "Tokat Salamura Asma Yaprağı",       fiyat: "–" },
         ],
       },
     ],
@@ -257,7 +432,7 @@ function KategoriPanel({ kat }: { kat: (typeof KATEGORILER)[0] }) {
           className="text-[10px] font-black tracking-[0.25em] uppercase mb-3"
           style={{ color: "rgba(189,35,51,0.5)" }}
         >
-          Et Kataloğu
+          Katalog
         </p>
         <h2
           className="text-5xl md:text-7xl font-black leading-none text-neutral-900"
@@ -407,18 +582,18 @@ export default function KatalogSayfasi() {
             className="text-[10px] font-black tracking-[0.3em] uppercase mb-5"
             style={{ color: "rgba(255,255,255,0.45)" }}
           >
-            Etlik Yayla Kasabı
+            Doğadan Kasap Mandıra
           </p>
           <h2
             className="text-4xl md:text-6xl font-black text-white leading-none mb-4"
             style={{ fontFamily: "var(--font-cormorant, Georgia, serif)", letterSpacing: "-0.02em" }}
           >
-            Taze Eti Kapınıza
+            Taze Ürünleri Kapınıza
             <em className="block not-italic" style={{ color: "rgba(0,0,0,0.25)" }}>Getirelim</em>
           </h2>
           <p className="text-white/60 text-sm md:text-base leading-relaxed mb-10 max-w-xl mx-auto">
-            Yemeksepeti üzerinden sipariş verin, kasap kesimi taze etiniz en kısa sürede
-            sofraya gelsin.
+            WhatsApp üzerinden sipariş verin, taze et ve mandıra ürünleriniz en kısa sürede
+            kapınıza gelsin.
           </p>
           <a
             href={SITE.ctaLink}

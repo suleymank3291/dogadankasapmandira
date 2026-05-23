@@ -118,8 +118,8 @@ export default function Loader({ onComplete }: LoaderProps) {
         }}
       >
         <Image
-          src="/logo.jpg"
-          alt="Etlik Yayla Kasabı"
+          src="/logo.png"
+          alt="Doğadan Kasap Mandıra"
           fill
           className="object-contain"
           priority

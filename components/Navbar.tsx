@@ -205,7 +205,7 @@ export default function Navbar() {
                 }}
               >
                 <Image
-                  src="/logo.jpg"
+                  src="/logo.png"
                   alt={SITE.marka}
                   fill
                   className="object-contain"
@@ -215,17 +215,17 @@ export default function Navbar() {
                 />
               </div>
 
-              <div 
-                ref={textRef} 
+              <div
+                ref={textRef}
                 className={`mt-2 text-center leading-none ${isMobile ? 'transition-all duration-500' : ''}`}
                 style={{
                   opacity: isMobile && (scrolled || isMenuOpen) ? 0 : 1,
                   transform: isMobile && (scrolled || isMenuOpen) ? 'translateY(1rem) scale(0.75)' : 'translateY(0) scale(1)',
                 }}
               >
-                <p className="text-white font-serif text-[18px] md:text-[24px] font-bold leading-tight">Etlik</p>
-                <p className="text-white font-serif text-[18px] md:text-[24px] font-bold leading-tight">Yayla</p>
-                <p className="text-white font-serif text-[18px] md:text-[24px] font-bold leading-tight">Kasabı</p>
+                <p className="text-white font-serif text-[18px] md:text-[24px] font-bold leading-tight">DOĞADAN</p>
+                <p className="text-white font-serif text-[18px] md:text-[24px] font-bold leading-tight">KASAP</p>
+                <p className="text-white font-serif text-[18px] md:text-[24px] font-bold leading-tight">MANDIRA</p>
               </div>
             </div>
           </Link>

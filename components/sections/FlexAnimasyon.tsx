@@ -83,15 +83,15 @@ export default function FlexAnimasyon() {
         style={{ maxWidth: isMobile ? "90vw" : "min(60vw, 700px)" }}
       >
         <p className="text-primary/60 text-[10px] md:text-xs font-black tracking-[0.3em] uppercase mb-5">
-          Etlik Yayla Kasabı
+          Doğadan Kasap Mandıra
         </p>
 
         <h2
           className="font-serif font-black text-neutral-900 leading-[1.1] mb-10 tracking-tight"
           style={{ fontSize: isMobile ? "3rem" : "clamp(3rem, 7vw, 6.5rem)" }}
         >
-          Taze Et,{" "}
-          <em className="text-primary not-italic block md:inline mt-2 md:mt-0">Doğru Kesim</em>
+          Doğal Ürün,{" "}
+          <em className="text-primary not-italic block md:inline mt-2 md:mt-0">Ustadan Kesim</em>
         </h2>
 
         <a
@@ -119,7 +119,7 @@ export default function FlexAnimasyon() {
         }}
       >
         <Image
-          src="/images/kategori/dry-aged-steak.webp"
+          src="/images/flex-left.jpg"
           alt=""
           fill
           className="object-cover"
@@ -142,7 +142,7 @@ export default function FlexAnimasyon() {
         }}
       >
         <Image
-          src="/images/kategori/kuzu-pirzola.webp"
+          src="/images/flex-right.jpg"
           alt=""
           fill
           className="object-cover"

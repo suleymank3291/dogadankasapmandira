@@ -32,8 +32,8 @@ const josefin = Josefin_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Etlik Yayla Kasabı — Ankara'nın En Taze Eti",
-  description: "Günlük taze et, özel kesim ve hijyen garantisi. Ankara Etlik'te yılın kasabı.",
+  title: "Doğadan Kasap Mandıra — Etimesgut'un En Taze Eti",
+  description: "Günlük taze et, özenli kesim ve güvenilir hizmet. Etimesgut Bağlıca'da kasap ve mandıra.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

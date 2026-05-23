@@ -43,3 +43,20 @@ next-env.d.ts
 # agent rules
 AGENTS.md
 CLAUDE.md
+
+# kullanılmayan medya — yerel durur, repoya gitmez
+/public/images/kategori/
+/public/images/hero-dogadan-1.jpg
+/public/images/hero-dogadan-2.jpg
+/public/file.svg
+/public/globe.svg
+/public/next.svg
+/public/vercel.svg
+/public/window.svg
+
+# test/jest
+jest.config.ts
+jest.setup.ts
+__tests__/
+__mocks__/
+/coverage
